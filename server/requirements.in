@@ -1,0 +1,12 @@
+# Direct dependencies. After editing, regenerate requirements.txt with:
+#   uv pip compile --universal --python-version 3.12 requirements.in -o requirements.txt
+fastapi
+google-genai
+groq
+langchain-text-splitters
+pillow
+pinecone
+python-dotenv
+requests
+sentence-transformers
+uvicorn

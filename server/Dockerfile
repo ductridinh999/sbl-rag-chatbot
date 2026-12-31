@@ -1,5 +1,5 @@
-# Use a slim Python 3.9 image to keep the file size down
-FROM python:3.9-slim
+# Use a slim Python 3.12 image to keep the file size down
+FROM python:3.12-slim
 
 # Set working directory
 WORKDIR /app
